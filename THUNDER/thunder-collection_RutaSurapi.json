@@ -1,0 +1,259 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "RutaSurapi",
+    "collectionId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+    "dateExported": "2026-12-16T03:02:42.965Z",
+    "version": "1.4",
+    "folders": [
+        {
+            "_id": "7fc81e60-38f5-47fc-b4cd-4184532e3aae",
+            "name": "Clientes",
+            "containerId": "",
+            "created": "2026-12-16T02:37:35.971Z",
+            "sortNum": 10000
+        },
+        {
+            "_id": "50c76796-2879-48c8-8a4e-fbfcf8dda62b",
+            "name": "Categorias",
+            "containerId": "",
+            "created": "2026-12-16T02:37:42.854Z",
+            "sortNum": 20000
+        },
+        {
+            "_id": "b1fdb41d-9613-45fa-b781-a29ce2678885",
+            "name": "Vehiculos",
+            "containerId": "",
+            "created": "2026-12-16T02:37:49.506Z",
+            "sortNum": 30000
+        },
+        {
+            "_id": "29ba0f59-0f8e-4d8b-bd35-a525e7eb81a9",
+            "name": "Ordenes",
+            "containerId": "",
+            "created": "2026-12-16T02:37:57.526Z",
+            "sortNum": 40000
+        }
+    ],
+    "requests": [
+        {
+            "_id": "afb15562-40bf-47fb-b4fe-ee87bd0d01b3",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "50c76796-2879-48c8-8a4e-fbfcf8dda62b",
+            "name": "GET - Listar categorias",
+            "url": "http://127.0.0.1:8000/api/categorias/",
+            "method": "GET",
+            "sortNum": 60000,
+            "created": "2026-12-16T02:41:25.953Z",
+            "modified": "2026-12-16T02:41:25.953Z",
+            "headers": []
+        },
+        {
+            "_id": "a9ce8ff2-facb-4876-ab34-97b624b54c8d",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "50c76796-2879-48c8-8a4e-fbfcf8dda62b",
+            "name": "POST - Crear categoria",
+            "url": "http://127.0.0.1:8000/api/categorias/",
+            "method": "POST",
+            "sortNum": 80000,
+            "created": "2026-12-16T02:41:42.489Z",
+            "modified": "2026-12-16T02:41:42.489Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "  \"nombre\": \"Frenos y Suspension\",\r",
+                    "  \"descripcion\": \"Revision y reemplazo de pastillas, discos y amortiguadores.\",\r",
+                    "  \"activa\": true\r",
+                    "}\r",
+                    ""
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "6b0bfc13-e8c2-493f-afda-b59f6ef19ae9",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "50c76796-2879-48c8-8a4e-fbfcf8dda62b",
+            "name": "DELETE - Eliminar categoria",
+            "url": "http://127.0.0.1:8000/api/categorias/4/",
+            "method": "DELETE",
+            "sortNum": 100000,
+            "created": "2026-12-16T02:41:58.308Z",
+            "modified": "2026-12-16T02:41:58.308Z",
+            "headers": []
+        },
+        {
+            "_id": "1bd2c959-3517-4b34-840d-be471ecb69f2",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "b1fdb41d-9613-45fa-b781-a29ce2678885",
+            "name": "GET - Listar vehiculos",
+            "url": "http://127.0.0.1:8000/api/vehiculos/",
+            "method": "GET",
+            "sortNum": 110000,
+            "created": "2026-12-16T02:42:06.104Z",
+            "modified": "2026-12-16T02:42:06.104Z",
+            "headers": []
+        },
+        {
+            "_id": "711f7d47-0354-45f8-aa7a-019afceb77b1",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "b1fdb41d-9613-45fa-b781-a29ce2678885",
+            "name": "POST - Crear vehiculo",
+            "url": "http://127.0.0.1:8000/api/vehiculos/",
+            "method": "POST",
+            "sortNum": 120000,
+            "created": "2026-12-16T02:42:12.831Z",
+            "modified": "2026-12-16T02:42:12.831Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "  \"patente\": \"kplm42\",\r",
+                    "  \"marca\": \"Hyundai\",\r",
+                    "  \"modelo\": \"Accent\",\r",
+                    "  \"anio\": 2020,\r",
+                    "  \"propietario\": 2\r",
+                    "}\r",
+                    ""
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "3c45294a-90e2-49d2-9a6b-24aaa1957a2f",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "b1fdb41d-9613-45fa-b781-a29ce2678885",
+            "name": "DELETE - Eliminar vehiculo",
+            "url": "http://127.0.0.1:8000/api/vehiculos/5/",
+            "method": "DELETE",
+            "sortNum": 150000,
+            "created": "2026-12-16T02:42:41.369Z",
+            "modified": "2026-12-16T02:42:41.369Z",
+            "headers": []
+        },
+        {
+            "_id": "4a6196bc-a4ec-4595-adad-73ac5951fb48",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "29ba0f59-0f8e-4d8b-bd35-a525e7eb81a9",
+            "name": "GET - Listar ordenes",
+            "url": "http://127.0.0.1:8000/api/ordenes/",
+            "method": "GET",
+            "sortNum": 160000,
+            "created": "2026-12-16T02:42:50.637Z",
+            "modified": "2026-12-16T02:42:50.637Z",
+            "headers": []
+        },
+        {
+            "_id": "b26f7633-6f80-477c-b516-99dc634e2545",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "29ba0f59-0f8e-4d8b-bd35-a525e7eb81a9",
+            "name": "POST - Crear orden",
+            "url": "http://127.0.0.1:8000/api/ordenes/",
+            "method": "POST",
+            "sortNum": 170000,
+            "created": "2026-12-16T02:42:57.398Z",
+            "modified": "2026-12-16T02:42:57.398Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\r",
+                    "  \"folio\": \"OT-2026-0101\",\r",
+                    "  \"vehiculo\": 1,\r",
+                    "  \"categoria\": 1,\r",
+                    "  \"diagnostico\": \"Revision de frenos delanteros y cambio de pastillas por desgaste.\",\r",
+                    "  \"costo_total\": \"85000.00\",\r",
+                    "  \"estado\": \"INGRESADA\"\r",
+                    "}\r",
+                    ""
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "ff2393a8-2114-4344-86a3-e912b1aff327",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "29ba0f59-0f8e-4d8b-bd35-a525e7eb81a9",
+            "name": "DELETE - Eliminar orden",
+            "url": "http://127.0.0.1:8000/api/ordenes/7/",
+            "method": "DELETE",
+            "sortNum": 220000,
+            "created": "2026-12-16T02:43:28.180Z",
+            "modified": "2026-12-16T02:43:28.180Z",
+            "headers": []
+        },
+        {
+            "_id": "ac38b41f-fa45-48f1-8d9b-35a6b337e733",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "7fc81e60-38f5-47fc-b4cd-4184532e3aae",
+            "name": "GET - Listar clientes",
+            "url": "http://127.0.0.1:8000/api/clientes/",
+            "method": "GET",
+            "sortNum": 230000,
+            "created": "2026-12-16T02:48:19.596Z",
+            "modified": "2026-12-16T02:48:19.596Z",
+            "headers": []
+        },
+        {
+            "_id": "de8b2596-36ae-4e55-9842-f2204163b405",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "7fc81e60-38f5-47fc-b4cd-4184532e3aae",
+            "name": "POST - Crear cliente",
+            "url": "http://127.0.0.1:8000/api/clientes/",
+            "method": "POST",
+            "sortNum": 240000,
+            "created": "2026-12-16T02:48:27.786Z",
+            "modified": "2026-12-16T02:48:27.786Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"rut\": \"11222333-2\",",
+                    "  \"nombre\": \"Juanito Soto\",",
+                    "  \"correo\": \"juanito.soto@gmail.cl\",",
+                    "  \"telefono\": \"+56977112233\"",
+                    "}",
+                    ""
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "455f059f-e2c9-4eb4-b7e3-4ecbcf44cca7",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "7fc81e60-38f5-47fc-b4cd-4184532e3aae",
+            "name": "PATCH - Actualizar cliente",
+            "url": "http://127.0.0.1:8000/api/clientes/2/",
+            "method": "PATCH",
+            "sortNum": 250000,
+            "created": "2026-12-16T02:48:36.851Z",
+            "modified": "2026-12-16T02:48:36.851Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"telefono\": \"+56988776655\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "c4a51bd9-6900-4cd3-aa7b-ddf2aa828ab6",
+            "colId": "196d5439-3b98-4403-b28f-c654e1b2a6cf",
+            "containerId": "7fc81e60-38f5-47fc-b4cd-4184532e3aae",
+            "name": "DELETE - Eliminar cliente",
+            "url": "http://127.0.0.1:8000/api/clientes/6/",
+            "method": "DELETE",
+            "sortNum": 260000,
+            "created": "2026-12-16T02:48:46.764Z",
+            "modified": "2026-12-16T02:48:46.764Z",
+            "headers": []
+        }
+    ],
+    "ref": "5Z2v7YhExd3eKpgtyD93xtU1XCzBJhRoUPyjILWlTneBS7wi-Z5F9XTmC0ynMWv7fZ0HKyT5l0AJ0uyQk89zMg"
+}
