@@ -308,7 +308,7 @@ CREATE TABLE `taller_categoriaservicio` (
   `activa` tinyint(1) NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `nombre` (`nombre`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -317,7 +317,7 @@ CREATE TABLE `taller_categoriaservicio` (
 
 LOCK TABLES `taller_categoriaservicio` WRITE;
 /*!40000 ALTER TABLE `taller_categoriaservicio` DISABLE KEYS */;
-INSERT INTO `taller_categoriaservicio` VALUES (1,'Mantención Preventiva','Revisión general de filtros y correas del vehículo',1),(2,'Sistema de Frenos','recambio de pastillas',1),(3,'Soldadura y Chasis','Categoría temporalmente fuera de servicio en sucursal',0);
+INSERT INTO `taller_categoriaservicio` VALUES (1,'Mantención Preventiva','Revisión general de filtros y correas del vehículo',1),(2,'Sistema de Frenos','recambio de pastillas',1),(3,'Soldadura','Categoría temporalmente fuera de servicio en sucursal',0);
 /*!40000 ALTER TABLE `taller_categoriaservicio` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -337,7 +337,7 @@ CREATE TABLE `taller_cliente` (
   PRIMARY KEY (`id`),
   UNIQUE KEY `rut` (`rut`),
   UNIQUE KEY `correo` (`correo`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -346,7 +346,7 @@ CREATE TABLE `taller_cliente` (
 
 LOCK TABLES `taller_cliente` WRITE;
 /*!40000 ALTER TABLE `taller_cliente` DISABLE KEYS */;
-INSERT INTO `taller_cliente` VALUES (1,'16452891-4','Juan Perez','Juan.perez@gmail.cl','+56912345678'),(2,'18923410-K','Cristobal Padilla','valentina.rojas@gmail.cl','+56998768978'),(3,'14230987-2','Benja Ignacio','Benja.Ignacio@gmail.cl','+56998453672');
+INSERT INTO `taller_cliente` VALUES (1,'16452891-4','Juan Perez','Juan.perez@gmail.cl','+56912345678'),(2,'18923410-K','Cristobal Padilla','cristobal.padilla@gmail.cl','+56988776655'),(3,'14230987-2','Benja Ignacio','Benja.Ignacio@gmail.cl','+56998453672');
 /*!40000 ALTER TABLE `taller_cliente` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -372,7 +372,7 @@ CREATE TABLE `taller_ordentrabajo` (
   KEY `taller_ordentrabajo_vehiculo_id_4591ebaa_fk_taller_vehiculo_id` (`vehiculo_id`),
   CONSTRAINT `taller_ordentrabajo_categoria_id_f4c9f4b6_fk_taller_ca` FOREIGN KEY (`categoria_id`) REFERENCES `taller_categoriaservicio` (`id`),
   CONSTRAINT `taller_ordentrabajo_vehiculo_id_4591ebaa_fk_taller_vehiculo_id` FOREIGN KEY (`vehiculo_id`) REFERENCES `taller_vehiculo` (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -381,7 +381,7 @@ CREATE TABLE `taller_ordentrabajo` (
 
 LOCK TABLES `taller_ordentrabajo` WRITE;
 /*!40000 ALTER TABLE `taller_ordentrabajo` DISABLE KEYS */;
-INSERT INTO `taller_ordentrabajo` VALUES (1,'OT-2026-0001','Cambio de aceite, filtro de aceite y revisión de filtro de aire.',85000.00,'FINALIZADA','2026-12-01 09:15:00.000000',1,1),(2,'OT-2026-0002','Pastillas delanteras gastadas, toca cambio completo.',120000.00,'EN_REPARACION','2026-12-03 11:30:00.000000',2,2),(3,'OT-2026-0003','Revisión de 60.000 km y chequeo preventivo general.',95000.00,'INGRESADA','2026-12-05 14:20:00.000000',1,3),(4,'OT-2026-0004','Rectificación de discos traseros y purga de frenos.',145000.00,'FINALIZADA','2026-12-07 16:45:00.000000',2,4),(5,'OT-2026-0005','Ruido al frenar suave, falta revisar pastillas y discos.',70000.00,'EN_REPARACION','2026-12-10 10:05:00.000000',2,1),(6,'OT-2026-0006','Mantención preventiva antes de viaje largo.',88000.00,'INGRESADA','2026-12-12 08:50:00.000000',1,2);
+INSERT INTO `taller_ordentrabajo` VALUES (1,'OT-2026-0001','Cambio de aceite, filtro de aceite y revisión de filtro de aire.',85000.00,'FINALIZADA','2026-12-01 09:15:00.000000',1,1),(2,'OT-2026-0002','Pastillas delanteras gastadas, toca cambio completo.',120000.00,'EN_REPARACION','2026-12-03 11:30:00.000000',2,2),(3,'OT-2026-0003','Revisión de 60.000 km y chequeo preventivo general.',95000.00,'INGRESADA','2026-12-05 14:20:00.000000',1,3),(4,'OT-2026-0004','Rectificación de discos traseros y purga de frenos.',145000.00,'FINALIZADA','2026-12-07 16:45:00.000000',2,4),(5,'OT-2026-0005','Ruido al frenar suave, falta revisar pastillas y discos.',70000.00,'EN_REPARACION','2026-12-10 10:05:00.000000',2,1),(6,'OT-2026-0006','Ruido al frenar suave',88000.00,'INGRESADA','2026-12-12 08:50:00.000000',1,2);
 /*!40000 ALTER TABLE `taller_ordentrabajo` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -403,7 +403,7 @@ CREATE TABLE `taller_vehiculo` (
   UNIQUE KEY `patente` (`patente`),
   KEY `taller_vehiculo_propietario_id_ee19cc76_fk_taller_cliente_id` (`propietario_id`),
   CONSTRAINT `taller_vehiculo_propietario_id_ee19cc76_fk_taller_cliente_id` FOREIGN KEY (`propietario_id`) REFERENCES `taller_cliente` (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_uca1400_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -412,7 +412,7 @@ CREATE TABLE `taller_vehiculo` (
 
 LOCK TABLES `taller_vehiculo` WRITE;
 /*!40000 ALTER TABLE `taller_vehiculo` DISABLE KEYS */;
-INSERT INTO `taller_vehiculo` VALUES (1,'ICKK67','Toyota','Hilux 2.8',2022,1),(2,'CRLM10','Nissan','NP300 Navara',2021,2),(3,'NYJR67','Hyundai','H-1 Cargo',2019,3),(4,'TZXR77','Chevrolet','Colorado',2023,1);
+INSERT INTO `taller_vehiculo` VALUES (1,'ICKK67','Toyota','Hilux 2.8',2022,1),(2,'CRLM10','Nissan','NP300 Navara',2026,2),(3,'NYJR67','Hyundai','H-1 Cargo',2019,3),(4,'TZXR77','Chevrolet','Colorado',2023,1);
 /*!40000 ALTER TABLE `taller_vehiculo` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -429,4 +429,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-15 23:28:34
+-- Dump completed on 2026-12-16 21:50:56
